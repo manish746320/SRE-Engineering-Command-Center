@@ -1,89 +1,59 @@
+# Manish Choudhary | Site Reliability Engineer
 
-# Manish Choudhary — SRE Portfolio
+A professional Site Reliability Engineering portfolio and interactive Engineering Command Center, built with Next.js, React, and TypeScript.
 
-A professional, multi-page Site Reliability Engineering portfolio built with Next.js and TypeScript.
+The project showcases my SRE experience, technical skills, reliability engineering principles, and practical engineering demonstrations.
 
-The website showcases professional experience, SRE skills, education, certification, engineering projects and practical reliability demonstrations.
+## About Me
 
-## Website Routes
+I am **Manish Choudhary**, a Site Reliability Engineer based in Pune, India, with 2+ years of experience supporting production environments across AWS and on-premises infrastructure.
 
-| Route | Description |
+My engineering focus includes:
+
+- Cloud infrastructure and Kubernetes operations
+- Infrastructure as Code and automation
+- Monitoring and observability
+- CI/CD and deployment reliability
+- Incident management and root cause analysis
+- Service Level Indicators (SLIs) and Service Level Objectives (SLOs)
+
+I focus on building reliable, scalable, observable, and resilient systems.
+
+## Professional Experience
+
+**Site Reliability Engineer — Cornerstone OnDemand**
+
+Pune, India | April 2024 – Present
+
+Key areas of responsibility:
+
+- Supporting production infrastructure across AWS and on-premises environments.
+- Managing Kubernetes workloads and containerized applications.
+- Building monitoring and observability solutions.
+- Automating infrastructure provisioning using Terraform and Ansible.
+- Supporting CI/CD pipelines and production deployments.
+- Participating in incident response, root cause analysis, and postmortems.
+
+Contributed to a reported **20% reduction in MTTR** through reliability improvements and operational practices.
+
+## Portfolio Features
+
+| Section | Description |
 |---|---|
-| `/` | Home, professional introduction and SRE principles |
-| `/about` | Professional profile and engineering approach |
-| `/experience` | Cornerstone OnDemand experience |
-| `/skills` | Technical skills organized by SRE domain |
-| `/projects` | Engineering projects and GitHub integration |
-| `/command-center` | Interactive SRE reliability dashboard |
-| `/education` | Master's degree and Bachelor's degree |
-| `/certifications` | RHCSA certification and verification |
-| `/contact` | Professional contact details and enquiry form |
-| `/resume` | PDF resume preview and download |
-| `/api/health` | Application health endpoint |
+| Home | Professional introduction and SRE overview |
+| About | Engineering approach and reliability principles |
+| Experience | Professional experience and responsibilities |
+| Skills | Technical skills organized by SRE domain |
+| Projects | Engineering projects and demonstrations |
+| Command Center | Interactive SRE dashboard and reliability demonstrations |
+| Education | Academic background |
+| Certifications | RHCSA certification information |
+| Resume | Online resume preview and PDF download |
+| Contact | Professional contact information and enquiry form |
 
-There is no Communities page or file-upload service.
+### SRE Engineering Command Center
 
-## Technology Stack
-
-### Frontend
-- Next.js
-- React
-- TypeScript
-- CSS
-- Responsive UI design
-
-### SRE and DevOps
-- AWS
-- Docker
-- Kubernetes
-- Terraform
-- Ansible
-- Jenkins
-- GitHub Actions
-- Linux
-
-### Monitoring and Observability
-- Prometheus
-- Grafana
-- ELK Stack
-- New Relic
-- OpenTelemetry
-
-### Deployment
-- GitHub
-- Vercel
-
-## Professional Profile
-
-Manish Choudhary
-
-Site Reliability Engineer
-Pune, India
-
-Professional experience:
-- Cornerstone OnDemand
-- Site Reliability Engineer
-- April 2024 – Present
-
-Education:
-- Master of Science – Information Technology
-- HSNC University, Mumbai
-- 9.79 CGPA
-- 2021–2023
-
-- Bachelor of Science – Information Technology
-- Mumbai University
-- 2018–2021
-
-Certification:
-- Red Hat Certified System Administrator (RHCSA)
-- Credential ID: 250-194-834
-
-The certification verification link is provided on the Certifications page. Credential status should be confirmed through Red Hat's official verification service.
-
-## SRE Command Center
-
-The Command Center provides interactive engineering demonstrations, including:
+The interactive dashboard demonstrates:
 
 - Application health overview
 - Reliability metrics
@@ -92,169 +62,151 @@ The Command Center provides interactive engineering demonstrations, including:
 - Incident simulation
 - Recovery demonstrations
 
-Important: Dashboard metrics and incident scenarios are simulated demonstration data unless explicitly connected to an external monitoring source.
+**Note:** Dashboard metrics and incident scenarios are simulated demonstration data. They are not live production telemetry unless explicitly connected to external monitoring sources.
 
-The website does not claim that simulated values are real production telemetry.
+### Application Health API
 
-## Application Health API
+The project includes a health-check endpoint:
 
-The portfolio provides:
+`GET /api/health`
 
-GET /api/health
+It reports the portfolio application's health status and deployment metadata. It does not independently monitor AWS, Kubernetes, or external infrastructure.
 
-Example response:
+## Technology Stack
 
-{
-  "status": "ok",
-  "service": "manish-sre-portfolio",
-  "environment": "development",
-  "version": "local",
-  "checkedAt": "..."
-}
+### Portfolio Development
 
-This endpoint reports application health. It does not independently verify AWS, Kubernetes or external infrastructure health.
+- Next.js
+- React
+- TypeScript
+- CSS
 
-## Contact Form
+### Cloud and Infrastructure
 
-The Contact page provides:
+- AWS
+- Linux
+- Docker
+- Kubernetes
+- Terraform
+- Ansible
 
-- Full name
-- Email address
-- Enquiry category
-- Subject
-- Message
+### Monitoring and Observability
 
-The form prepares a Gmail compose message addressed to:
+- Prometheus
+- Grafana
+- ELK Stack
+- New Relic
+- CloudWatch
+- OpenTelemetry
 
-mchoudhary07021@gmail.com
+### CI/CD and Automation
 
-The visitor must review and manually send the email.
+- Jenkins
+- Git
+- GitHub Actions
+- Bash / Shell
+- Python
 
-The portfolio does not store enquiries, upload attachments or claim that a message has been sent automatically.
-
-Direct email, phone, LinkedIn and GitHub contact options are also available.
-
-## Social Profiles
-
-The following profile links are supported:
+### Deployment
 
 - GitHub
-- LinkedIn
-- Instagram
-- YouTube
-- X / Twitter
-- Facebook
-- Google
+- Vercel
 
-GitHub and LinkedIn use the supplied profile URLs. Other platforms remain placeholders until actual profile URLs are provided.
+## Education
 
-GitHub:
-https://github.com/manish746320
+**Master of Science — Information Technology**
 
-## Resume
+HSNC University, Mumbai | 2021–2023
 
-The resume PDF is served from:
+CGPA: 9.79
 
-public/manish-choudhary-sre-resume.pdf
+**Bachelor of Science — Information Technology**
 
-The Resume page provides an embedded preview and download options.
+Mumbai University | 2018–2021
 
-The PDF is intentionally publicly accessible so recruiters can view and download it. It may contain personal contact information.
+## Certification
 
-## Design Features
+**Red Hat Certified System Administrator (RHCSA)**
 
-- Responsive multi-page layout
-- Professional navigation
-- Dark and light theme
-- Theme-aware colour system
-- Animated infrastructure preloader
-- SRE principles and reliability concepts
-- Interactive dashboard demonstrations
-- Service topology visualizations
-- Accessible keyboard navigation
-- Reduced-motion support
-- Responsive mobile layout
+Credential ID: `250-194-834`
 
-## Local Development Setup
+[Verify certification through Red Hat](https://rhtapps.redhat.com/verify)
+
+## Run Locally
 
 ### Prerequisites
 
 - Node.js
 - npm
 - Git
-- Visual Studio Code
 
 ### 1. Clone the repository
 
+```bash
 git clone https://github.com/manish746320/SRE-Engineering-Command-Center.git
+```
 
-### 2. Enter the project directory
+### 2. Open the project directory
 
+```bash
 cd SRE-Engineering-Command-Center
+```
 
 ### 3. Install dependencies
 
+```bash
 npm ci
+```
 
-### 4. Start development server
+### 4. Start the development server
 
+```bash
 npm run dev
+```
 
-Open:
+Open `http://localhost:3000` in your browser.
 
-http://localhost:3000
+### 5. Create a production build
 
-## Production Build
-
-Run:
-
+```bash
 npm run build
+```
 
-Start the production server locally:
+### 6. Run the production server locally
 
+```bash
 npm run start
+```
 
-## Security Practices
+## Security and Privacy
 
-- No passwords, API keys or access tokens should be committed.
-- Local environment files are excluded using `.gitignore`.
-- No R2 storage or Cloudflare upload credentials are required.
-- No database credentials are required by the current website.
-- Public contact information is intentionally displayed.
-- The public resume should be reviewed before deployment.
-- Never upload confidential company information or production credentials.
+- Environment files and secrets are excluded from Git.
+- Never commit passwords, API keys, access tokens, or production credentials.
+- Do not publish confidential company information or production data.
+- Dashboard demonstration data should not be mistaken for actual production monitoring.
+- The contact form prepares an email draft for the visitor to review and send.
 
-## Deployment Strategy
+## Roadmap
 
-The portfolio is designed for personal hosting on Vercel using its free Hobby offering, subject to its eligibility and usage limits.
-
-The public deployment can use a free:
-
-*.vercel.app
-
-hostname.
-
-No paid custom domain or AWS infrastructure is necessary for the initial portfolio deployment.
-
-Free-tier limits and provider policies can change. Monitor usage and avoid enabling paid services without reviewing their costs.
-
-## Future Engineering Improvements
-
-Planned enhancements include:
+Planned engineering enhancements include:
 
 - Real external uptime monitoring
-- Application performance monitoring
 - OpenTelemetry integration
 - Production SLO tracking
-- GitHub Actions CI/CD
+- CI/CD automation and deployment workflows
 - Infrastructure architecture demonstrations
-- Incident response and recovery exercises
 - AI-powered portfolio assistant
 
-Future functionality will be clearly distinguished from implemented features.
+Planned features will be identified separately from implemented functionality.
+
+## Connect With Me
+
+- **Email:** [mchoudhary07021@gmail.com](mailto:mchoudhary07021@gmail.com)
+- **LinkedIn:** [Manish Choudhary](https://www.linkedin.com/in/Manish07)
+- **GitHub:** [manish746320](https://github.com/manish746320)
 
 ---
 
-Designed and maintained by Manish Choudhary.
+**Designed and maintained by Manish Choudhary**
 
 Site Reliability Engineer | Pune, India

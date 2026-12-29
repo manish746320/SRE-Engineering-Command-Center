@@ -9,15 +9,28 @@ export function Preloader() {
     try {
       if (window.sessionStorage.getItem("sre-portfolio-intro-seen") === "1") return;
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      setVisible(true);
-      const timer = window.setTimeout(() => {
-        setVisible(false);
-        window.sessionStorage.setItem("sre-portfolio-intro-seen", "1");
-      }, 900);
-      return () => window.clearTimeout(timer);
     } catch {
-      setVisible(false);
+      // If browser storage or media preferences are unavailable, skip the intro.
+      return;
     }
+
+    let hideTimer: number | undefined;
+    const showTimer = window.setTimeout(() => {
+      setVisible(true);
+      hideTimer = window.setTimeout(() => {
+        setVisible(false);
+        try {
+          window.sessionStorage.setItem("sre-portfolio-intro-seen", "1");
+        } catch {
+          // The animation can finish even when session storage is disabled.
+        }
+      }, 900);
+    }, 0);
+
+    return () => {
+      window.clearTimeout(showTimer);
+      if (hideTimer !== undefined) window.clearTimeout(hideTimer);
+    };
   }, []);
 
   if (!visible) return null;

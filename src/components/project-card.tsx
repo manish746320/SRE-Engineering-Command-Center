@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { featuredProject } from "@/lib/site-data";
 
 export function ProjectCard() {
@@ -16,7 +17,7 @@ export function ProjectCard() {
         <h3>{featuredProject.title}</h3>
         <p>{featuredProject.summary}</p>
         <div className="tag-list">{featuredProject.stack.map((item) => <span className="tag" key={item}>{item}</span>)}</div>
-        <div className="project-card-actions"><a className="text-link" href={featuredProject.github} target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a><a className="text-link" href="/projects">Project details <span>→</span></a></div>
+        <div className="project-card-actions"><a className="text-link" href={featuredProject.github} target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a><Link className="text-link" href="/projects">Project details <span>→</span></Link></div>
       </div>
     </article>
   );

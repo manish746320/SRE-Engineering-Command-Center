@@ -147,7 +147,7 @@ export function ContactForm() {
         />
       </label>
 
-      <div className="upload-privacy-note">
+      <div className="contact-privacy-note">
         <strong>Privacy notice:</strong>
         {" "}Your message is prepared in Gmail. This portfolio
         does not store your enquiry or send it automatically.

@@ -3,8 +3,12 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 import { Preloader } from "@/components/preloader";
+import { PortfolioAssistant } from "@/components/portfolio-assistant";
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const metadata: Metadata = {
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: {
     default: "Manish Choudhary | Site Reliability Engineer",
     template: "%s | Manish Choudhary",
@@ -39,6 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         <SiteHeader />
         <div id="main-content">{children}</div>
         <SiteFooter />
+        <PortfolioAssistant />
       </body>
     </html>
   );

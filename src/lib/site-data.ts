@@ -9,7 +9,7 @@ export const profile = {
   github: "https://github.com/manish746320",
   resume: "/manish-choudhary-sre-resume.pdf",
   certificationId: "250-194-834",
-  certificationUrl: "https://rhtapps.redhat.com/verify?certId=250-194-834",
+  certificationUrl: "https://rhtapps.redhat.com/verify/?certId=250-194-834&isSearch=False&verify=Verify",
 };
 
 export const navigation = [
@@ -18,8 +18,10 @@ export const navigation = [
   { label: "Experience", href: "/experience" },
   { label: "Skills", href: "/skills" },
   { label: "Projects", href: "/projects" },
-  { label: "Command Center", href: "/command-center" },
+  { label: "SRE Lab", href: "/command-center" },
   { label: "Education", href: "/education" },
+  { label: "Certifications", href: "/certifications" },
+  { label: "Achievements", href: "/achievements" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -123,7 +125,7 @@ export const certification = {
   acronym: "RHCSA",
   provider: "Red Hat",
   credentialId: "250-194-834",
-  verificationUrl: "https://rhtapps.redhat.com/verify?certId=250-194-834",
+  verificationUrl: "https://rhtapps.redhat.com/verify?certId=250-194-834&isSearch=False&verify=Verify",
   providerUrl: "https://www.redhat.com/en/services/certification/rhcsa",
 };
 
@@ -139,7 +141,7 @@ export const featuredProject = {
     "Prometheus / Grafana observability demonstrations",
     "GitHub Actions CI/CD workflow",
     "Incident simulation and recovery walkthroughs",
-    "AI-assisted recruiter Q&A using verified public profile information",
+    "A local portfolio Q&A guide using curated public profile information",
   ],
   stack: ["Next.js", "TypeScript", "Tailwind CSS", "GitHub", "GitHub Actions", "Vercel"],
   github: profile.github,

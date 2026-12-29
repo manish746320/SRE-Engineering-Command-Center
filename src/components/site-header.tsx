@@ -22,13 +22,14 @@ export function SiteHeader() {
           className="mobile-menu-button"
           type="button"
           aria-expanded={menuOpen}
+          aria-controls="main-navigation"
           aria-label={menuOpen ? "Close navigation" : "Open navigation"}
           onClick={() => setMenuOpen((open) => !open)}
         >
           <span /><span /><span />
         </button>
 
-        <nav className={`main-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">
+        <nav id="main-navigation" className={`main-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">
           {navigation.map((item) => {
             const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
             return (
@@ -63,18 +64,19 @@ export function SiteFooter() {
         </Link>
         <p>Building reliable systems through automation, observability and thoughtful operations.</p>
         <div className="footer-links">
-          <Link href="/command-center">Command Center</Link>
+          <Link href="/command-center">SRE Operations Lab</Link>
           <Link href="/skills">Skills</Link>
           <Link href="/projects">Projects</Link>
           <Link href="/education">Education</Link>
-          <Link href="/certifications">Certification</Link>
+          <Link href="/certifications">Certifications</Link>
+          <Link href="/achievements">Achievements</Link>
           <Link href="/contact">Contact</Link>
           <Link href={profile.resume}>Resume PDF</Link>
         </div>
       </div>
       <div className="footer-bottom">
         <span>© 2026 Manish Choudhary</span>
-        <span>Designed for reliability · Hosted on a free-tier target</span>
+        <span>Designed for reliability · Built for free-tier hosting</span>
         <a href="#top" className="back-to-top" aria-label="Back to top">↑</a>
       </div>
     </footer>

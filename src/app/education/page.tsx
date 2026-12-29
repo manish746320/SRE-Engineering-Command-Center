@@ -15,11 +15,11 @@ export default function EducationPage() {
           <div className="education-card-head"><BrandLogo src={item.logo} alt={item.logoAlt} fallback={item.kind === "postgraduate" ? "HSNC" : "MU"} className="university-logo" /><span className="education-period">{item.period}</span></div>
           <span className="section-kicker">{item.kind === "postgraduate" ? "POSTGRADUATE DEGREE" : "UNDERGRADUATE DEGREE"}</span>
           <h3>{item.degree}</h3><h4>{item.field}</h4><p>{item.institution}</p>
-          {item.result ? <div className="cgpa-panel"><span>ACADEMIC PERFORMANCE</span><strong>9.79</strong><small>CGPA</small></div> : <div className="education-result-placeholder">Bachelor's degree · 2018–2021</div>}
+          {item.result ? <div className="cgpa-panel"><span>ACADEMIC PERFORMANCE</span><strong>9.79</strong><small>CGPA</small></div> : <div className="education-result-placeholder">Bachelor&apos;s degree · 2018–2021</div>}
           <a className="text-link" href={item.website} target="_blank" rel="noreferrer">Visit institution website ↗</a>
         </article>)}
       </div>
-      <div className="education-note"><span className="note-icon">i</span><p>The 9.79 CGPA is shown for the Master's degree based on the information you provided. No undergraduate score has been added because none was supplied.</p></div>
+      <div className="education-note"><span className="note-icon">i</span><p>The 9.79 CGPA is shown for the Master&apos;s degree based on the information you provided. No undergraduate score has been added because none was supplied.</p></div>
       <div className="detail-actions"><Link className="button button-ghost" href="/">← Back home</Link><Link className="button button-primary" href="/certifications">View certification →</Link></div>
     </section>
   </main>;

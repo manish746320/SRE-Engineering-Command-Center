@@ -10,7 +10,7 @@ export default function HomePage() {
       <section className="home-hero shell">
         <div className="hero-copy">
           <span className="eyebrow"><i className="status-dot" /> SITE RELIABILITY ENGINEER · PUNE, INDIA</span>
-          <p className="hero-overline">HELLO, I'M</p>
+          <p className="hero-overline">HELLO, I&apos;M</p>
           <h1>Manish <span>Choudhary.</span></h1>
           <h2>Engineering reliable systems for the real world.</h2>
           <p className="hero-description">A Site Reliability Engineer with 2+ years of experience supporting production systems across AWS and on-prem environments. Focused on Kubernetes, infrastructure automation, CI/CD, observability and incident response.</p>
@@ -64,15 +64,15 @@ export default function HomePage() {
           <div className="command-teaser-copy">
             <span className="section-kicker">SRE ENGINEERING LAB</span>
             <h2>Explore the <span>Command Center.</span></h2>
-            <p>Inspect an interactive service-topology and incident-response demonstration. The dashboard is clearly marked as simulated until real telemetry is connected.</p>
+            <p>Explore incident scenarios, service dependencies and SLO calculations in a browser-based sandbox. Every metric is clearly labelled as simulated.</p>
             <Link className="button button-primary" href="/command-center">Open Command Center <span>↗</span></Link>
           </div>
           <div className="command-teaser-visual" aria-label="Command center dashboard concept, simulated values">
             <div className="teaser-window-bar"><span /><span /><span /><b>RELIABILITY / OVERVIEW</b><small>DEMO</small></div>
-            <div className="teaser-metric-row"><div><small>AVAILABILITY SLI</small><strong>--.--%</strong><i>Awaiting telemetry</i></div><div><small>LATENCY P95</small><strong>--- ms</strong><i>Awaiting telemetry</i></div></div>
+            <div className="teaser-metric-row"><div><small>SIMULATED AVAILABILITY</small><strong>99.92%</strong><i>Reference baseline</i></div><div><small>SIMULATED LATENCY P95</small><strong>182 ms</strong><i>Reference baseline</i></div></div>
             <div className="teaser-topology"><span>EDGE</span><i /><span>API</span><i /><span>OBS</span></div>
             <div className="teaser-bars"><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /><span /></div>
-            <p>LIVE DATA NOT CONNECTED · PLACEHOLDER VIEW</p>
+            <p>SIMULATED BASELINE · OPEN LAB TO RUN INCIDENTS</p>
           </div>
         </div>
       </section>
@@ -99,9 +99,10 @@ export default function HomePage() {
       <section className="section shell section-spaced home-credentials">
         <div className="credential-preview"><span className="section-kicker">05 / EDUCATION</span><h2>Academic foundation.</h2><strong>9.79 CGPA</strong><p>Master of Science · Information Technology</p><small>HSNC University, Mumbai · 2021–2023</small><Link className="text-link" href="/education">Explore education →</Link></div>
         <div className="credential-preview"><span className="section-kicker">06 / CERTIFICATION</span><h2>Verified skills matter.</h2><strong>{certification.acronym}</strong><p>{certification.name}</p><small>Credential ID: {certification.credentialId}</small><Link className="text-link" href="/certifications">View credential details →</Link></div>
+        <div className="credential-preview"><span className="section-kicker">07 / ACHIEVEMENTS</span><h2>Milestones and growth.</h2><strong>Selected</strong><p>Professional contributions, education and credentials.</p><small>Resume-supported highlights with clear source context.</small><Link className="text-link" href="/achievements">Explore achievements →</Link></div>
       </section>
 
-      <section className="closing-cta"><div className="shell closing-cta-inner"><div><span className="section-kicker">LET'S CONNECT</span><h2>Discuss reliability, cloud and engineering.</h2><p>For professional opportunities, technical discussions or project conversations.</p></div><div className="hero-actions"><Link className="button button-primary" href="/contact">Contact me <span>↗</span></Link><Link className="button button-ghost" href="/resume">See my resume</Link></div></div></section>
+      <section className="closing-cta"><div className="shell closing-cta-inner"><div><span className="section-kicker">LET&apos;S CONNECT</span><h2>Discuss reliability, cloud and engineering.</h2><p>For professional opportunities, technical discussions or project conversations.</p></div><div className="hero-actions"><Link className="button button-primary" href="/contact">Contact me <span>↗</span></Link><Link className="button button-ghost" href="/resume">See my resume</Link></div></div></section>
     </main>
   );
 }

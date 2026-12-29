@@ -7,12 +7,16 @@ export function ThemeToggle() {
 
   useEffect(() => {
     const saved = window.localStorage.getItem("manish-portfolio-theme");
-    if (saved === "light" || saved === "dark") {
-      setTheme(saved);
-      document.documentElement.dataset.theme = saved;
-      const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-      if (themeColor) themeColor.content = saved === "light" ? "#edf8fd" : "#080d19";
-    }
+    if (saved !== "light" && saved !== "dark") return;
+
+    document.documentElement.dataset.theme = saved;
+    const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+    if (themeColor) themeColor.content = saved === "light" ? "#edf8fd" : "#080d19";
+
+    // Defer React state hydration to the next frame instead of updating state
+    // synchronously inside the effect.
+    const frame = window.requestAnimationFrame(() => setTheme(saved));
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   function toggleTheme() {

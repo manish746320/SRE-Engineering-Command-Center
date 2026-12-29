@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BrandLogo } from "@/components/brand-logo";
 import { PageHero } from "@/components/page-hero";
+import { ExperienceTenure } from "@/components/experience-tenure";
+import styles from "./experience.module.css";
 import { experience } from "@/lib/site-data";
 
 export const metadata: Metadata = { title: "Experience", description: "Professional SRE experience at Cornerstone OnDemand." };
@@ -15,7 +17,7 @@ export default function ExperiencePage() {
         <article className="experience-detail-card">
           <div className="experience-logo-wrap"><BrandLogo src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Cornerstone_OnDemand_logo.svg" alt="Cornerstone brand logo" fallback="C" className="company-logo" /></div>
           <div className="experience-detail-main">
-            <div className="experience-detail-top"><div><span className="section-kicker">{experience.period}</span><h3>{experience.role}</h3><h4>{experience.company}</h4></div><div className="experience-meta"><span>{experience.location}</span><span>Production / hybrid environments</span></div></div>
+            <div className="experience-detail-top"><div><div className={styles.periodRow}><span className="section-kicker">{experience.period}</span><ExperienceTenure start="2024-04" /></div><h3>{experience.role}</h3><h4>{experience.company}</h4></div><div className="experience-meta"><span>{experience.location}</span><span>Production / hybrid environments</span></div></div>
             <p className="experience-summary">{experience.summary}</p>
             <ul className="responsibility-list">{experience.highlights.map((item) => <li key={item}>{item}</li>)}</ul>
             <div className="tag-list">{experience.technologies.map((item) => <span className="tag" key={item}>{item}</span>)}</div>

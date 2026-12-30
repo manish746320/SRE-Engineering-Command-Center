@@ -13,7 +13,7 @@ export default function HomePage() {
           <p className="hero-overline">HELLO, I&apos;M</p>
           <h1>Manish <span>Choudhary.</span></h1>
           <h2>Engineering reliable systems for the real world.</h2>
-          <p className="hero-description">A Site Reliability Engineer with 2+ years of experience supporting production systems across AWS and on-prem environments. Focused on Kubernetes, infrastructure automation, CI/CD, observability and incident response.</p>
+          <p className="hero-description">A Site Reliability Engineer with 2.8+ years of experience supporting production systems across AWS and on-prem environments. Focused on Kubernetes, infrastructure automation, CI/CD, observability and incident response.</p>
           <div className="hero-actions">
             <Link className="button button-primary" href="/projects">Explore SRE work <span>↗</span></Link>
             <Link className="button button-ghost" href="/resume">View resume <span>↗</span></Link>
@@ -27,12 +27,16 @@ export default function HomePage() {
             <div className="console-body">
               <span className="console-muted">$ whoami</span><strong className="console-name">manish-choudhary</strong>
               <span className="console-muted">$ reliability-focus --list</span>
-              <div className="console-tags"><span>AWS</span><span>Kubernetes</span><span>Docker</span><span>Terraform</span></div>
+              <div className="console-tags"><span>AWS</span><span>Kubernetes</span><span>Docker</span><span>Ansible</span></div>
               <span className="console-muted">$ observability --stack</span>
               <p>Prometheus · Grafana · ELK · New Relic · OpenTelemetry</p>
               <div className="console-separator" />
-              <div className="console-stat-row"><div><b>2+</b><small>Years in SRE</small></div><div><b>20%</b><small>MTTR reduction*</small></div><div><b>RHCSA</b><small>Certification</small></div></div>
-              <small className="console-footnote">*Achievement stated in professional resume · profile summary, not live telemetry</small>
+              <div className="console-stat-row">
+                <div><b>2.8+</b><small>Years in SRE</small></div>
+                <div><b>24/7</b><small>Production ops</small></div>
+                <div><b>RHCSA</b><small>Certification</small></div>
+              </div>
+              <small className="console-footnote">Professional profile highlights · no live production telemetry</small>
             </div>
           </div>
           <div className="float-note float-note-top"><span className="pulse-dot" /> Production-minded engineering</div>
@@ -80,13 +84,30 @@ export default function HomePage() {
       <section className="section section-band">
         <div className="shell split-section">
           <div><span className="section-kicker">02 / EXPERIENCE SNAPSHOT</span><h2>Production experience.<br /><span>Operational ownership.</span></h2><p>Site Reliability Engineer at Cornerstone OnDemand, supporting business-critical systems across AWS and on-prem environments.</p><Link className="text-link" href="/experience">View full experience <span>→</span></Link></div>
-          <div className="experience-snapshot"><div className="snapshot-top"><span className="snapshot-mark">C</span><div><strong>Cornerstone OnDemand</strong><small>Site Reliability Engineer · Pune</small></div><span className="status-pill status-live">APR 2024 — PRESENT</span></div><div className="snapshot-divider" /><div className="snapshot-tags">{["AWS / EKS", "Docker", "Terraform", "Prometheus", "Grafana", "Jenkins", "Incident response"].map((x) => <span className="tag" key={x}>{x}</span>)}</div><p>Resume-supported responsibilities and tools. No client systems, internal dashboards or confidential company information are displayed.</p></div>
+          <div className="experience-snapshot"><div className="snapshot-top"><span className="snapshot-mark">C</span><div><strong>Cornerstone OnDemand</strong><small>Site Reliability Engineer · Pune</small></div><span className="status-pill status-live">APR 2024 — PRESENT</span></div><div className="snapshot-divider" /><div className="snapshot-tags">{["AWS / EKS", "Docker", "Ansible", "Prometheus", "Grafana", "Jenkins", "Incident response"].map((x) => <span className="tag" key={x}>{x}</span>)}</div><p>Resume-supported responsibilities and tools. No client systems, internal dashboards or confidential company information are displayed.</p></div>
         </div>
       </section>
 
       <section className="section shell section-spaced" id="skills">
         <div className="section-heading-row"><div><span className="section-kicker">03 / TECHNICAL TOOLKIT</span><h2>Core SRE <span>capabilities.</span></h2></div><Link className="text-link" href="/skills">All skills and tools →</Link></div>
-        <div className="skill-preview-grid">{skillGroups.slice(0, 4).map((group) => <article className="skill-preview" key={group.title}><span>{group.number}</span><h3>{group.title}</h3><p>{group.description}</p><div className="tag-list">{group.skills.slice(0, 5).map((skill) => <span className="tag" key={skill}>{skill}</span>)}</div></article>)}</div>
+        <div className="skill-preview-grid">
+          {skillGroups.slice(0, 4).map((group) => {
+            const previewSkills = group.skills
+              .filter((skill) => skill.toLowerCase() !== "terraform")
+              .slice(0, 5);
+
+            return (
+              <article className="skill-preview" key={group.title}>
+                <span>{group.number}</span>
+                <h3>{group.title}</h3>
+                <p>{group.description}</p>
+                <div className="tag-list">
+                  {previewSkills.map((skill) => <span className="tag" key={skill}>{skill}</span>)}
+                </div>
+              </article>
+            );
+          })}
+        </div>
       </section>
 
       <section className="section section-band">

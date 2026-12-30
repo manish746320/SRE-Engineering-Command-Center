@@ -61,7 +61,7 @@ export function InfrastructureArchitecture() {
       </div>
       <aside className="architecture-detail" aria-live="polite">
         <span className="section-kicker">COMPONENT INSPECTOR / {selected.layer.toUpperCase()}</span>
-        <h4>{selected.name}</h4>
+        <h3>{selected.name}</h3>
         <NodeStatus failed={selectedFailed} />
         <p>{selected.purpose}</p>
         <div><small>DEPENDENCIES</small><p>{selected.dependencies}</p></div>

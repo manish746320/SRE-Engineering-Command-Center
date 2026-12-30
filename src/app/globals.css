@@ -9,7 +9,7 @@
   --surface-3: #192946;
   --text: #f4f6ff;
   --muted: #a3aec4;
-  --subtle: #74839e;
+  --subtle: #9aa8bf;
   --line: rgba(164, 180, 218, .17);
   --line-strong: rgba(164, 180, 218, .3);
   /* Semantic palette: violet = identity, cyan = infrastructure,
@@ -43,7 +43,7 @@
   --surface-3: #d8edf8;
   --text: #10264b;
   --muted: #50647e;
-  --subtle: #73879d;
+  --subtle: #526a83;
   --line: rgba(20, 61, 103, .15);
   --line-strong: rgba(20, 61, 103, .27);
   /* Same semantic roles, tuned for light-surface contrast */
@@ -821,7 +821,7 @@ html, body, .site-header, .site-footer, .section-band,
 .architecture-bottom-grid .architecture-node { width: 100%; min-height: 88px; }
 .architecture-caption { margin: 18px 0 0; color: var(--subtle); text-align: center; font-size: 8px; letter-spacing: .13em; }
 .architecture-detail { display: flex; flex-direction: column; gap: 16px; padding: 23px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-.architecture-detail h4 { margin: -8px 0 0; font-size: 21px; }
+.architecture-detail h3 {  margin: -8px 0 0;  font-size: 21px;}
 .architecture-detail > p { margin: -8px 0 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
 .architecture-detail > div { display: grid; gap: 6px; padding-top: 13px; border-top: 1px solid var(--line); }
 .architecture-detail > div small { color: var(--accent); font-size: 8px; font-weight: 900; letter-spacing: .13em; }
@@ -1115,5 +1115,76 @@ html, body, .site-header, .site-footer, .section-band,
   .portfolio-assistant:has(.assistant-input-row input:focus) .assistant-launcher {
     visibility: hidden;
     pointer-events: none;
+  }
+}
+/* Cornerstone logo — readable in both dark and light themes. */
+.experience-logo-wrap {
+  align-items: center;
+  align-self: start;
+  width: 100%;
+  max-width: 120px;
+  min-height: 90px;
+  padding: 10px;
+}
+
+.brand-logo.company-logo {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 68px;
+  padding: 10px 7px;
+  overflow: hidden;
+  border: 1px solid rgba(16, 24, 40, 0.10);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(8, 15, 30, 0.10);
+}
+
+.brand-logo.company-logo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 54px;
+  object-fit: contain;
+}
+
+.brand-logo.company-logo .brand-logo-fallback {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #172033;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: lowercase;
+}
+
+:root:not([data-theme="light"]) .experience-logo-wrap {
+  background: color-mix(in srgb, var(--surface) 70%, var(--bg-elevated));
+  border-color: var(--line-strong);
+}
+
+:root[data-theme="light"] .experience-logo-wrap {
+  background: var(--surface-2);
+  border-color: var(--line);
+}
+
+:root:not([data-theme="light"]) .brand-logo.company-logo {
+  border-color: rgba(16, 24, 40, 0.12);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+}
+
+:root[data-theme="light"] .brand-logo.company-logo {
+  border-color: rgba(16, 38, 75, 0.12);
+  box-shadow: 0 4px 14px rgba(16, 38, 75, 0.08);
+}
+
+@media (max-width: 760px) {
+  .experience-logo-wrap {
+    max-width: 150px;
+    min-height: 82px;
   }
 }
